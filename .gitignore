@@ -1,0 +1,24 @@
+# Dependencias y módulos
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# IDEs y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Archivos del sistema
+Thumbs.db
+
+# Archivos temporales
+*.tmp
+*.bak
+*.log
+
+# Entorno
+.env
+.env.local
